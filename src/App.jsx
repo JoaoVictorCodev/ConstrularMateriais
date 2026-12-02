@@ -15,7 +15,7 @@ import ProductDetail from "./pages/ProductDetail";
 import Cart from "./pages/Cart";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import "./styles/global.css";
+import "./Styles/global.css";
 
 const ROTAS = [
   { path: "/", element: <Home /> },
